@@ -1,0 +1,51 @@
+<!DOCTYPE html><html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tecmar | Energia e Climatização com Segurança</title>
+  <meta name="description" content="Tecmar – Serviços profissionais de eletricista e ar-condicionado. Instalação, manutenção e climatização com segurança." />
+  <style>
+    body { margin:0; font-family: Arial, Helvetica, sans-serif; background:#0f172a; color:#fff; }
+    header { background: linear-gradient(90deg,#0f172a,#111827); padding:30px 20px; }
+    .container { max-width:1200px; margin:auto; }
+    .logo { display:flex; align-items:center; gap:15px; }
+    .logo img { height:60px; }
+    .hero { display:grid; grid-template-columns:1fr 1fr; gap:40px; padding:60px 20px; align-items:center; }
+    .hero h1 { font-size:42px; margin-bottom:20px; }
+    .hero p { font-size:18px; color:#cbd5e1; }
+    .btn { display:inline-block; margin-top:25px; padding:15px 30px; background:#dc2626; color:#fff; text-decoration:none; border-radius:8px; font-weight:bold; }
+    .services { background:#020617; padding:60px 20px; }
+    .services h2 { text-align:center; font-size:36px; margin-bottom:40px; }
+    .cards { display:grid; grid-template-columns:repeat(auto-fit,minmax(260px,1fr)); gap:30px; }
+    .card { background:#111827; padding:30px; border-radius:14px; box-shadow:0 10px 25px rgba(0,0,0,.4); }
+    .card h3 { margin-bottom:15px; color:#38bdf8; }
+    .cta { background:linear-gradient(90deg,#dc2626,#1d4ed8); padding:60px 20px; text-align:center; }
+    .cta h2 { font-size:36px; margin-bottom:20px; }
+    footer { background:#020617; padding:30px 20px; text-align:center; color:#94a3b8; }
+    @media(max-width:768px){ .hero{ grid-template-columns:1fr; } .hero h1{ font-size:32px; }}
+  </style>
+</head>
+<body><header>
+  <div class="container logo">
+    <img src="logo-tecmar.png" alt="Tecmar Logo" />
+    <h2>TECMAR</h2>
+  </div>
+</header><section class="hero container">
+  <div>
+    <h1>Energia e Climatização<br>com Segurança</h1>
+    <p>Serviços profissionais de eletricista e ar-condicionado residencial e predial. Qualidade, segurança e confiança.</p>
+    <a class="btn" href="https://wa.me/5545998335794" target="_blank">Chamar no WhatsApp</a>
+  </div>
+  <div>
+    <img src="ar-condicionado.png" alt="Instalação de ar-condicionado" style="width:100%; border-radius:20px;" />
+  </div>
+</section><section class="services">
+  <div class="container">
+    <h2>Nossos Serviços</h2>
+    <div class="cards">
+      <div class="card">
+        <h3>⚡ Eletricista</h3>
+        <p>Instalações elétricas, manutenção, troca de quadro de luz, revisões e prevenção.</p>
+      </div>
+      <div class="card">
+        <h3>❄️ Ar-Cond
